@@ -1,0 +1,63 @@
+Q1 – Prime Numbers Program
+Purpose:
+This program generates all prime numbers up to a limit entered by the user, and allows the user to either view them or look up a prime number by its order.
+
+How it Works:
+
+is_prime(num): Checks if a number is prime by testing divisibility from 2 to num-1.
+
+generate_primes(limit): Builds a dictionary of prime numbers with their order as the key and the prime number as the value.
+
+After the user enters a maximum limit, the program displays a menu:
+
+View all prime numbers
+
+Look up a prime number by its position
+
+Exit the program
+
+Notes:
+
+The algorithm is simple but not efficient for large limits because it checks all numbers up to n-1. It could be optimized using the square root method.
+
+Using a dictionary makes looking up a prime by position fast and convenient.
+
+Q2 – Rock, Paper, Scissors Game
+Purpose:
+A simple interactive game where the user plays “Rock, Paper, Scissors” against the computer, with score tracking.
+
+How it Works:
+
+get_user_choice(): Prompts the user to enter "rock", "paper", or "scissors" and validates the input.
+
+get_computer_choice(): Randomly selects one of the three choices for the computer.
+
+determine_winner(user, computer): Determines the winner based on the standard game rules.
+
+play_game(): Runs the main game loop, keeps track of scores, displays results, and asks if the user wants to play again.
+
+Notes:
+
+Code is well-structured into functions, making it easy to modify or expand.
+
+Could be enhanced with additional features, such as best-of series or tracking win/loss history.
+
+Q3 – Animal Quiz
+Purpose:
+A multiple-choice quiz to test the user’s knowledge about animals.
+
+How it Works:
+
+The quiz is stored as a list of dictionaries, each containing:
+
+question (string)
+
+options (list of answer choices)
+
+answer (correct option letter)
+
+The program loops through each question, displays it with its options, and collects the user’s answer.
+
+If the answer is correct, the score is incremented; otherwise, the correct answer is displayed.
+
+At the end, the program displays the final score out of the total number of questions.
